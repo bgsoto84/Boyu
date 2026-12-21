@@ -1,0 +1,27 @@
+# === kaichi-managed: version-control allowlist (nested, relative to this directory) ===
+# Ignore all kaichi working state by default; track only the project-management
+# surface (roadmap, cards) and the dispatch state the harness reads to resume
+# (agent inboxes), plus the harness hooks every checkout needs. kaichi owns and
+# force-syncs this file on every update; do not hand-edit.
+**
+!.gitignore
+!forge.yaml
+!roadmap/
+!roadmap/**
+!cards/
+!cards/**
+!agents/
+!agents/*/
+!agents/*/inbox/
+!agents/*/inbox/**
+!hooks/
+!hooks/**
+!contrib/
+!contrib/*/
+!contrib/*/baseline.json
+!contrib/*/LEDGER.md
+!contrib/*/checks/
+!contrib/*/checks/**
+cards/**/*_temp_*
+cards/**/*_backup_*
+cards/.lock/

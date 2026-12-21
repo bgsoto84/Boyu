@@ -1,0 +1,32 @@
+schema_version: "3.0.0"
+document_version: "0.1.0"
+last_updated: "2026-12-21"
+
+metadata:
+  maintained_by: "Your Team"
+  review_frequency: "Monthly"
+  related_docs:
+    - "docs/README.md"
+  tools:
+    roadmap_tracking: "roadmap.yaml"
+    task_tracking: "kaichi cards"
+    Kaichi_mcp: "https://github.com/muunkky/kaichi-mcp"
+
+milestones:
+  m1:
+    id: "m1"
+    title: "Milestone 1.0"
+    description: "Initial release"
+    status: "todo"
+    start_date: "2026-12-21"
+    target_completion: "2026-01-31"
+    stories:
+      s1:
+        id: "s1"
+        title: "S1: First Story"
+        description: "Complete initial projects"
+        status: "todo"
+        success_criteria:
+          - "Core projects implemented"
+          - "Documentation complete"
+        projects: {}
